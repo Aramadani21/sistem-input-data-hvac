@@ -1,2 +1,2 @@
 # sistem-input-data-hvac
-sistem input monitoring hvac harian memudahkan pekerja saat input data temp dan hasil laporan bisa di download
+sistem input monitoring hvac harian agar memudahkan pekerja saat input data/ catat temp dan hasil laporan bisa di download
