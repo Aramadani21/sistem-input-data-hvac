@@ -1,0 +1,324 @@
+/* 
+   Sistem HVAC RESINDA PARK XXI Karawang
+   Premium CSS Stylesheet
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  --primary-gradient: linear-gradient(
+    135deg,
+    #0f2027 0%,
+    #203a43 50%,
+    #2c5364 100%
+  );
+  --accent-gradient: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  --danger-gradient: linear-gradient(135deg, #ea384d 0%, #d31027 100%);
+  --warning-gradient: linear-gradient(135deg, #f12711 0%, #f5af19 100%);
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.4);
+}
+
+body {
+  font-family:
+    "Plus Jakarta Sans",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-image: url("../images/background.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #2d3748;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-logo {
+  width: 42px;
+  height: auto;
+  margin-right: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar Premium Styling */
+.navbar {
+  background: var(--primary-gradient) !important;
+  padding: 15px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+  background: linear-gradient(120deg, #ffffff 0%, #38ef7d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar-brand i {
+  animation: spin 8s linear infinite;
+  display: inline-block;
+  margin-right: 5px;
+  -webkit-text-fill-color: #38ef7d;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.nav-link {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8) !important;
+  padding: 8px 16px !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin: 0 2px;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 8px 0;
+  background: #fff;
+  backdrop-filter: blur(10px);
+}
+
+.dropdown-item {
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f3f6f9;
+  color: #11998e;
+}
+
+/* Cards & Glassmorphism */
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 24px;
+  transition:
+    transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1),
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 20px 24px;
+  font-weight: 700;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.card-footer {
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 16px 24px;
+}
+
+/* Stats Cards */
+.card.bg-primary {
+  background: var(--primary-gradient) !important;
+}
+.card.bg-success {
+  background: var(--accent-gradient) !important;
+}
+.card.bg-danger {
+  background: var(--danger-gradient) !important;
+}
+.card.bg-warning {
+  background: var(--warning-gradient) !important;
+}
+
+.card.bg-primary,
+.card.bg-success,
+.card.bg-danger,
+.card.bg-warning {
+  color: #fff !important;
+}
+
+/* Form Controls & Inputs */
+.form-label {
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  padding: 5px 5px;
+  font-weight: 150;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #11998e;
+  box-shadow: 0 0 0 4px rgba(17, 153, 142, 0.15);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  background: var(--primary-gradient);
+  border: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, #1a3642 0%, #2c5364 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(44, 83, 100, 0.3);
+}
+
+.btn-success {
+  background: var(--accent-gradient);
+  border: none;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #0e857b 0%, #2fd36e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(56, 239, 125, 0.3);
+}
+
+/* Tables */
+.table {
+  border-collapse: separate;
+  border-spacing: 0 6px;
+}
+
+.table thead th {
+  background-color: #f7fafc;
+  border-bottom: none;
+  color: #718096;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  padding: 16px 20px;
+}
+
+.table tbody tr {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f8fafc !important;
+  transform: scale(1.002);
+}
+
+.table td {
+  padding: 16px 20px;
+  background: #fff;
+  border-top: 1px solid #edf2f7;
+  border-bottom: 1px solid #edf2f7;
+  vertical-align: middle;
+}
+
+.table td:first-child {
+  border-left: 1px solid #edf2f7;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.table td:last-child {
+  border-right: 1px solid #edf2f7;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Alerts styling */
+.alert {
+  border: none;
+  border-radius: 12px;
+  padding: 16px 24px;
+  font-weight: 500;
+}
+
+/* Footer Styling */
+footer {
+  background: var(--primary-gradient) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin-top: auto;
+  font-weight: 400;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
